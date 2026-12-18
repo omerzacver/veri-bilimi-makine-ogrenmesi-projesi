@@ -166,6 +166,7 @@ Sistemi uçtan uca denemek için projenin hazırlanışını anlatan 35 saniyeli
 |---|---|
 | `test videolari/Makine Ogrenmesi ile YouTube Begeni Tahmini - Proje Sureci.mp4` | Test girdisi: 35 sn, 1280×720, projenin hazırlanış aşamalarını anlatan tanıtım videosu |
 | `test videolari/Uygulama Testi - Proje Sureci videosu ile.mp4` | Testin kaydı: kısayoldan açılış → video seçimi → 6 adım → analiz (47 sn, altyazılı) |
+| `test videolari/Kullanici Testi - Omer Yasin Ekici.mp4` | Öğrencinin kendi bilgisayarında yaptığı ekran kaydı (40 sn): uygulamaya başka bir video ("Kayıt 2026-12-12 192636.mp4", 0:32) yüklenir; süreye göre otomatik "Kısa video" seçimi, ülke, başlık ve açıklama adımları gösterilir |
 
 **Girdiler**
 | Alan | Değer |
