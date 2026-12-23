@@ -1,5 +1,0 @@
-GET /               -> 200  {'servis': 'YouTube Beğeni Tahmini API', 'test_sayfasi': '/docs', 'model': 'Karar Ağacı (ayarlı)'}
-GET /model-bilgisi  -> 200  model=Karar Ağacı (ayarlı)  test R2=0.377
-POST /tahmin        -> 200  tahmini_begeni=5,910  en_iyi_saat=18:00 (5,910)
-POST /tahmin (hatali ulke) -> 422  Geçersiz ülke. Seçenekler: ['CA', 'DE', 'FR', 'GB', 'IN', 'JP', 'KR', 'MX', 'RU', 'US']
-POST /tahmin (saat=30)     -> 422  (dogrulama hatasi bekleniyor)
