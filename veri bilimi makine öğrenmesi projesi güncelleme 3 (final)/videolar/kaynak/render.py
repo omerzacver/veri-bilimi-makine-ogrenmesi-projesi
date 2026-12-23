@@ -36,7 +36,7 @@ def video(ids, ad, muzik, muzik_db):
     sure = ses_hatti(ids, R / f"{ad}_ses.wav")
     tmp = R / f"tmp_{ad}.mp4"
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(R / f"{ad}_video.mp4"), "-i", str(R / f"{ad}_ses.wav"), "-i", str(M / muzik),
-                    "-filter_complex", f"[1:a]aresample=44100,volume=1.6,asplit[sk][ses];[2:a]volume={muzik_db}dB[mz];[mz][sk]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];[md][ses]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]",
+                    "-filter_complex", f"[1:a]aresample=44100,volume=1.0,asplit[sk][ses];[2:a]volume={muzik_db}dB[mz];[mz][sk]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];[md][ses]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", str(tmp)], check=True)
     return tmp, sure
 if __name__ == "__main__":
@@ -44,5 +44,5 @@ if __name__ == "__main__":
     if sys.argv[1] == "sureler":
         print(sum(int(round(sahne_suresi(i) * 30)) / 30 for i in V), sum(int(round(sahne_suresi(i) * 30)) / 30 for i in E))
     else:
-        t, s = video(V, "vlog", "muzik_vlog.wav", -14); t.rename(M / "Vlog - Bir Veri Bilimi Ogrencisinin Gunu.mp4"); print("vlog", s)
-        t, s = video(E, "egitim", "muzik_egitim.wav", -15); t.rename(M / "Egitim - Karar Agaci ile Begeni Tahmini.mp4"); print("egitim", s)
+        t, s = video(V, "vlog", "muzik_vlog.wav", -23); t.rename(M / "Vlog - Bir Veri Bilimi Ogrencisinin Gunu.mp4"); print("vlog", s)
+        t, s = video(E, "egitim", "muzik_egitim.wav", -24); t.rename(M / "Egitim - Karar Agaci ile Begeni Tahmini.mp4"); print("egitim", s)
