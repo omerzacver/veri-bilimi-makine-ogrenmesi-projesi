@@ -1,0 +1,11 @@
+# Notebook'lar ve API icin gerekli paketler (masaustu uygulamasi ek paket istemez)
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn==1.9.1
+joblib>=1.3
+jupyter
+fastapi>=0.110
+uvicorn>=0.27
+pydantic>=2
